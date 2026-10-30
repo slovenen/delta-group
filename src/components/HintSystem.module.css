@@ -1,0 +1,121 @@
+
+.trigger {
+  padding: 10px 14px;
+  border: 1px solid #777;
+  background: transparent;
+  color: #ddd;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.trigger:hover {
+  background: #ddd;
+  color: #111;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgb(0 0 0 / 85%);
+}
+
+.modal {
+  position: relative;
+  width: min(100%, 480px);
+  padding: 32px;
+  border: 1px solid #555;
+  background: #0b0b0b;
+  color: #ddd;
+  font-family: "Courier New", monospace;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  border: 0;
+  background: transparent;
+  color: #aaa;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.label {
+  color: #777;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.modal h2 {
+  margin: 24px 0;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.message {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.detail {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.timer {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid #333;
+}
+
+.timer p {
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.timer strong {
+  display: block;
+  margin: 12px 0 20px;
+  font-size: 28px;
+  font-weight: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.retrieve {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #777;
+  background: transparent;
+  color: #eee;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.retrieve:hover:not(:disabled) {
+  background: #ddd;
+  color: #111;
+}
+
+.retrieve:disabled {
+  border-color: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.complete {
+  margin-top: 28px;
+  color: #aaa;
+  font-size: 12px;
+}

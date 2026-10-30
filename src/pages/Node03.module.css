@@ -1,0 +1,207 @@
+
+.page {
+  min-height: 100vh;
+  padding: 40px 24px;
+  background: #080b08;
+  color: #d5e8d0;
+  font-family: "Courier New", monospace;
+}
+
+.header {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  color: #A8FF60;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  margin: 8px 0;
+}
+
+.terminal {
+  max-width: 800px;
+  min-height: 350px;
+  margin: 0 auto;
+  padding: 28px;
+  text-align: left;
+  border: 1px solid #38502c;
+  background: #0c110c;
+  box-shadow: 0 0 25px rgba(168, 255, 96, 0.05);
+  line-height: 1.8;
+}
+
+.system {
+  color: #A8FF60;
+  font-weight: bold;
+}
+
+.muted {
+  color: #71816b;
+}
+
+.footer {
+  max-width: 800px;
+  margin: 40px auto 0;
+  color: #52604d;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  width: 100%;
+  max-width: 350px;
+
+  margin: 30px auto 0;
+}
+
+.authForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #A8FF60;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.authForm input {
+  padding: 10px;
+  border: 1px solid #526b42;
+  outline: none;
+  background: #080b08;
+  color: #A8FF60;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.authForm input:focus {
+  border-color: #A8FF60;
+}
+
+.authForm button {
+  padding: 12px;
+  border: 1px solid #A8FF60;
+  background: transparent;
+  color: #A8FF60;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.authForm button:hover {
+  background: #A8FF60;
+  color: #080b08;
+}
+
+.warning {
+  color: #ff5555;
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(255, 85, 85, 0.35);
+}
+
+.system {
+  color: #A8FF60;
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(168, 255, 96, 0.25);
+}
+
+.message {
+  color: #d5e8d0;
+  line-height: 1.7;
+}
+
+.cursor {
+  display: block;
+  width: fit-content;
+  margin-top: 12px;
+  color: #A8FF60;
+  animation: blink 1s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.message,
+.system,
+.warning {
+  animation: textAppear 0.35s ease-out both;
+}
+
+@keyframes textAppear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page {
+  transition: background-color 0.6s ease;
+}
+
+.warningMode {
+  background-color: #160707;
+}
+
+.warningMode .terminal {
+  border-color: #ff5555;
+  box-shadow:
+    0 0 15px rgba(255, 50, 50, 0.15),
+    inset 0 0 20px rgba(255, 50, 50, 0.04);
+
+  transition:
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.warningMode .warning {
+  color: #ff5555;
+  text-shadow: 0 0 8px rgba(255, 50, 50, 0.5);
+}
+
+.glitch {
+  animation: screenGlitch 0.5s ease-in-out;
+}
+
+@keyframes screenGlitch {
+  0% {
+    transform: translateX(0);
+    filter: none;
+  }
+
+  20% {
+    transform: translateX(-3px);
+    filter: brightness(1.8);
+  }
+
+  40% {
+    transform: translateX(3px);
+    filter: brightness(0.7);
+  }
+
+  60% {
+    transform: translateX(-2px);
+    filter: brightness(1.5);
+  }
+
+  80% {
+    transform: translateX(2px);
+    filter: none;
+  }
+
+  100% {
+    transform: translateX(0);
+    filter: none;
+  }
+}

@@ -1,0 +1,192 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #e5e5e5;
+  font-family: "Courier New", monospace;
+}
+
+main {
+  min-height: 100vh;
+  padding: 48px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header,
+section,
+footer {
+  width: 100%;
+  max-width: 560px;
+}
+
+header {
+  padding-bottom: 28px;
+  border-bottom: 1px solid #333;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(22px, 4vw, 30px);
+  letter-spacing: 5px;
+  font-weight: 800;
+}
+
+header p {
+  margin-bottom: 0;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+section {
+  padding-top: 36px;
+}
+
+section > p:first-child {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+
+code {
+  display: block;
+  margin: 24px 0 36px;
+  padding: 20px;
+  border: 1px solid #444;
+  font-size: 16px;
+  letter-spacing: 5px;
+  text-align: center;
+  color: #fff;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+input,
+button {
+  font: inherit;
+  border: 1px solid #555;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+}
+
+input {
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #aaa;
+}
+
+button {
+  padding: 12px 20px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+button:hover {
+  background: #222;
+}
+
+.connectButton {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  padding: 14px 20px;
+  border: 1px solid #777;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 3px;
+  font-size: 12px;
+  transition: background 150ms ease;
+}
+
+.connectButton:hover {
+  background: #222;
+}
+
+form button {
+  width: 100%;
+}
+
+
+.systemMessage {
+  margin: 18px 0;
+  color: #d8d8d8;
+  font-size: 13px;
+  line-height: 1.8;
+  letter-spacing: 2px;
+  overflow-wrap: anywhere;
+}
+
+.connection {
+  margin-top: 28px;
+  animation: reveal 0.6s ease-out both;
+}
+
+.connectButton {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 24px;
+  border: 1px solid #777;
+  background: transparent;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 3px;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.connectButton:hover {
+  background: #1a1a1a;
+  border-color: #ddd;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@media (max-width: 480px) {
+  main {
+    padding: 28px 18px 18px;
+  }
+
+  header {
+    padding-bottom: 22px;
+  }
+
+  section {
+    padding-top: 28px;
+  }
+
+  code {
+    letter-spacing: 3px;
+  }
+}

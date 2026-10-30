@@ -1,0 +1,13 @@
+
+.cursor {
+  display: inline-block;
+  margin-left: 5px;
+  color: #e5e5e5;
+  animation: blink 1s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}

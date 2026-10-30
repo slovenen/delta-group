@@ -1,0 +1,38 @@
+.footer {
+  width: 100%;
+  max-width: 560px;
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer span,
+.status {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.status {
+  margin-bottom: 0;
+}
+
+.footer button {
+  min-width: 90px;
+  padding: 12px 20px;
+  border: 1px solid #555;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.footer button:hover {
+  background: #222;
+}
