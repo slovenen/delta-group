@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import styles from "./TerminalPuzzle.module.css";
 
-const WISHLIST_URL = "/wishlist";
+const WISHLIST_URL = "/#/wishlist";
 
 const INITIAL_MESSAGES = [
   {
