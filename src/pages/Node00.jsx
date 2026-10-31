@@ -9,7 +9,7 @@ function Node00() {
   const [authorized, setAuthorized] = useState(false);
   const [error, setError] = useState(false);
   const [code, setCode] = useState("");
-  const params = new URLSearchParams(window.location.search);
+  const params = new URLSearchParams(window.location.hash.split("?")[1] || "");
   const token = params.get("access");
   const operative = operatives[token];
 
@@ -85,12 +85,7 @@ function Node00() {
                 <Typewriter text="INITIALIZATION COMPLETE" speed={40} />
               </p>
 
-              <a
-                className={styles.connectButton}
-                href="/node/01"
-                target="_blank"
-                rel="noreferrer"
-              >
+              <a href="/#/node/01" target="_blank" rel="noreferrer">
                 CONNECT
               </a>
             </div>

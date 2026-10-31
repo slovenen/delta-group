@@ -16,7 +16,7 @@ export function initNode02Auth() {
           "color: #A8FF60; font-size: 14px;"
         );
 
-        const nodeUrl = `${window.location.origin}/node/03`;
+        const nodeUrl = `${window.location.origin}/#/node/03`;
 
         console.log(
           "%cNEXT DESTINATION:",
