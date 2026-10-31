@@ -87,7 +87,7 @@ function Node00() {
 
               <a
                 className={styles.connectButton}
-                href="/node/01"
+                href="/#/node/01"
                 target="_blank"
                 rel="noreferrer"
               >
