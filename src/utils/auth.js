@@ -4,7 +4,7 @@ export function initNode02Auth() {
     window.authenticate = (username, password) => {
       if (
         username === "delChop17_" &&
-        password === "HELLOshakespeare"
+        password === "HELLOshakespeare" || "HELLOSHAKESPEARE"
       ) {
         console.log(
           "%c[ ACCESS GRANTED ]",
@@ -66,7 +66,7 @@ export function initNode02Auth() {
     );
 
     console.log(
-      "%cUse: authenticate(username, password)",
+      "%cUse: authenticate('username', 'password')",
       "color: #ffffff; font-size: 13px;"
     );
   }, 30000);

@@ -63,9 +63,9 @@ export default function TerminalPuzzle() {
         addMessage("delChop17_", "Нет. Попробуй ещё.");
       }
     } else if (stage === 1) {
-      if (normalized.toUpperCase() === "CCVLPHGGMB") { //пароль!
+      if (normalized.toUpperCase() === "CCVLPHGHMB") { //пароль!
         addMessage("system", "IDENTITIES VERIFIED.");
-        addMessage("delChop17_", "Неплохо, запомни свои ответы они тебе помогут");
+        addMessage("delChop17_", "Неплохо, запомни самый первый и последний ответ, он поможет на следующем этапе");
         addMessage("system", "NODE 02 // ACCESS GRANTED");
         addMessage("system", "delChop17_ покинул сессию");
 
